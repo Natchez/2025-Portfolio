@@ -90,7 +90,7 @@ export class Projects implements AfterViewInit{
         'in Storybook, tested with Chromatic, and designed with accessibility ' +
         'in mind.',
       technologies: ['Figma', 'Angular', 'Chromatic', 'Storybook', 'NotionAI'],
-      image: './assets/buttons.png',
+      image: './assets/buttons.webp',
       links: [
         {
           name: 'Notion Docs',
@@ -120,15 +120,11 @@ export class Projects implements AfterViewInit{
         ' documents, proofs of concepts, and more. This link is\n' +
         ' password protected, please reach out if you’d like access.',
       technologies: ['Sketch', 'Adobe CC', 'Principle', 'Node.js', 'Figma'],
-      image: './assets/workexamples.png',
+      image: './assets/workexamples.webp',
       links: [
         {
           name: 'Priority Work',
           url: 'https://www.figma.com/deck/iPCzGUxzUUzL4ONPGrQv8F/Priority-Work?node-id=2023-57884&t=kVpTiPWMGerie1XM-1'
-        },
-        {
-          name: 'Priority Interview Exercise Work',
-          url: 'https://github.com/example'
         },
         {
           name: 'ICU Medical',
@@ -142,8 +138,8 @@ export class Projects implements AfterViewInit{
       description: 'A modern bowling platform for bowlers and lane' +
         ' managers, offering ball-specific analytics, score tracking,' +
         ' league support, and lane management tools across mobile and desktop',
-      technologies: ['Angular', 'TypeScript', 'Ionic', 'Supbase', 'Figma', 'Adobe CC'],
-      image: './assets/wds.png',
+      technologies: ['Angular', 'TypeScript', 'Ionic', 'Supabase', 'Figma', 'Adobe CC'],
+      image: './assets/wds.webp',
       links: [
         {
           name: 'Case Study',
@@ -162,7 +158,7 @@ export class Projects implements AfterViewInit{
         'insurance platform with React and MUI in mind to create a' +
         ' cleaner, more intuitive, and accessible platform',
       technologies: ['Figma', 'Adobe XD'],
-      image: './assets/insurance.png',
+      image: './assets/insurance.webp',
       links: [
         {
           name: 'Desktop Prototype (2022)',
@@ -188,8 +184,8 @@ export class Projects implements AfterViewInit{
       description:
         'A digital recipe management application designed for friends and family.\n' +
         'Features include customizable recipe creation, and shopping lists.',
-      technologies: ['Angular', 'TailwindCSS', 'Supbase', 'AWS', 'Figma', 'Ionic'],
-      image: './assets/fccb.png',
+      technologies: ['Angular', 'TailwindCSS', 'Supabase', 'AWS', 'Figma', 'Ionic'],
+      image: './assets/fccb.webp',
       links: [
         {
           name: 'Mobile Prototype',
